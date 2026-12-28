@@ -1,0 +1,29 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Large datasets
+data/raw/
+data/processed/
+data/input.txt
+data/processed_data.pt
+
+# Model checkpoints
+model/*.pt
+
+# Training logs
+logs/
+*.log
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db
